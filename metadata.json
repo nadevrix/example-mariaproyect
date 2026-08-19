@@ -1,0 +1,10 @@
+{
+  "name": "Bolivia Alerta Clima & Riesgos",
+  "description": "Plataforma integral de monitoreo meteorológico, alertas sísmicas, focos de incendio y zonas de riesgo en Bolivia con asistente IA interactivo en tiempo real.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
